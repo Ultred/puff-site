@@ -1,8 +1,14 @@
 @font-face {
   font-family: Manrope;
   font-display: swap;
-  src: url("/fonts/manrope.woff2") format("woff2");
-  font-weight: 200 800;
+  src: url("/fonts/manrope-500.woff2") format("woff2");
+  font-weight: 500;
+}
+@font-face {
+  font-family: Manrope;
+  font-display: swap;
+  src: url("/fonts/manrope-600.woff2") format("woff2");
+  font-weight: 600;
 }
 :root {
   --ink:#061724;
@@ -42,7 +48,7 @@ button:disabled { cursor:default }
 .icon.down { transform:rotate(90deg) }
 .icon.north { transform:rotate(-90deg) }
 .icon.reverse { transform:rotate(180deg) }
-h1,h2 { font-size:var(--display); font-weight:525; letter-spacing:-.062em; line-height:1.02; text-wrap:balance }
+h1,h2 { font-size:var(--display); font-weight:500; letter-spacing:-.062em; line-height:1.02; text-wrap:balance }
 h2 { font-size:clamp(55px,5.3vw,94px) }
 p { font-size:var(--body); line-height:1.5; letter-spacing:-.032em }
 .mast { color:white; position:absolute; inset:0 0 auto; z-index:9 }
@@ -52,10 +58,10 @@ p { font-size:var(--body); line-height:1.5; letter-spacing:-.032em }
 .header-inner,.brand,.main-links,.tools,.text-link,.header-inner .tools button,
 .pill,.actions,.coin,.icon-control,.outline-control { display:flex; align-items:center }
 .header-inner { min-height:var(--head); gap:clamp(18px,2.5vw,48px) }
-.brand { width:fit-content; gap:11px; font-size:clamp(17px,1.33vw,23px); font-weight:640; letter-spacing:-.044em; white-space:nowrap }
+.brand { width:fit-content; gap:11px; font-size:clamp(17px,1.33vw,23px); font-weight:600; letter-spacing:-.044em; white-space:nowrap }
 .brand img { width:43px; height:43px; border-radius:27% }
 .main-links { margin-left:auto; gap:clamp(20px,2.44vw,50px) }
-.main-links a,.header-inner button,.return { font-weight:550; font-size:16px; letter-spacing:-.026em }
+.main-links a,.header-inner button,.return { font-weight:600; font-size:16px; letter-spacing:-.026em }
 .main-links a,.site-footer nav a { padding:12px 0; position:relative }
 .main-links a::after,.site-footer nav a::after { content:''; position:absolute; inset:auto 0 7px; height:2px; background:currentColor; transform:scaleX(0); transform-origin:left; transition:transform .24s var(--ease-out) }
 .main-links a[aria-current]::after { transform:scaleX(1) }
@@ -107,9 +113,9 @@ p { font-size:var(--body); line-height:1.5; letter-spacing:-.032em }
 .wordmark span:nth-child(3) img { transform:rotate(1.5deg) }
 .wordmark span:nth-child(4) img { transform:rotate(3.5deg) }
 .hero-baseline { position:absolute; inset:auto 0 max(9.4%,77px); display:flex; align-items:flex-end; justify-content:space-between; gap:20px }
-.release { font-size:clamp(16px,1.25vw,21px); margin:0 0 20px; line-height:1.4; font-weight:540; letter-spacing:-.028em }
+.release { font-size:clamp(16px,1.25vw,21px); margin:0 0 20px; line-height:1.4; font-weight:500; letter-spacing:-.028em }
 .message h1 { margin-left:-.05em; font-size:min(6.13vw,10.05svh,119px) }
-.dive { position:absolute; bottom:0; left:50%; transform:translateX(-50%); font-size:14px; font-weight:550; letter-spacing:-.035em; text-align:center; padding-inline:12px }
+.dive { position:absolute; bottom:0; left:50%; transform:translateX(-50%); font-size:14px; font-weight:600; letter-spacing:-.035em; text-align:center; padding-inline:12px }
 .dive span { display:block; background:rgba(255,255,255,.63); width:1px; height:32px; margin:12px auto 0; position:relative }
 .dive span::before { position:absolute; top:0; left:-2px; width:5px; height:5px; border-radius:50%; content:''; background:white }
 /* Gameplay and controls */
@@ -151,12 +157,12 @@ p { font-size:var(--body); line-height:1.5; letter-spacing:-.032em }
 #pump { touch-action:none; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; isolation:isolate; position:relative; overflow:hidden; min-width:206px; justify-content:space-between }
 #pump .icon { width:22px; height:22px }
 .meter { position:absolute; background:var(--gold); inset:0; transform-origin:left; transform:scaleX(0); pointer-events:none; z-index:-1 }
-.hint { font-size:16px; margin:13px 0 0!important; font-weight:670 }
+.hint { font-size:16px; margin:13px 0 0!important; font-weight:600 }
 .story { background:var(--sand); --gap:clamp(18px,2.5vw,42px); --slide:calc((100% - var(--gap))/2) }
 .story-heading,.story-tools,.foot-row,.imprint,.site-footer nav,.contact-lead,.email,.movie-top { display:flex; align-items:center }
 .story-heading,.imprint,.foot-row,.contact-lead,.movie-top { justify-content:space-between }
 .story-tools { gap:12px }
-.counter { margin-right:15px; font-variant-numeric:tabular-nums; font-weight:650; font-size:18px }
+.counter { margin-right:15px; font-variant-numeric:tabular-nums; font-weight:600; font-size:18px }
 .outline-control { width:54px; height:54px; color:white; background:var(--ink) }
 .outline-control:disabled { opacity:.33 }
 .panels { display:flex; gap:var(--gap); margin-top:clamp(35px,4vw,76px); overflow:auto; scrollbar-width:none; scroll-snap-type:x mandatory; overscroll-behavior-x:contain }
@@ -165,14 +171,14 @@ p { font-size:var(--body); line-height:1.5; letter-spacing:-.032em }
 html:not(.js) .panels { scrollbar-width:auto; padding-bottom:15px }
 html:not(.js) .panels::-webkit-scrollbar { display:block }
 .panel img { width:100%; aspect-ratio:4/3; object-fit:cover }
-.panel figcaption { margin-top:22px; max-width:45ch; font-size:var(--body); font-weight:550; line-height:1.45; letter-spacing:-.032em }
+.panel figcaption { margin-top:22px; max-width:45ch; font-size:var(--body); font-weight:600; line-height:1.45; letter-spacing:-.032em }
 .questions { background:var(--tide); min-height:78svh }
 .questions .chapter-grid { align-items:start }
 .questions-heading { grid-column:1/6 }
 .crab { width:55%; margin:10% 0 0 7% }
 .answers { grid-column:6/-1 }
 details { padding:7px 0; font-size:clamp(20px,1.88vw,33px) }
-summary { display:flex; align-items:center; justify-content:space-between; cursor:pointer; list-style:none; gap:28px; padding:16px 0; font-weight:630; letter-spacing:-.05em; line-height:1.25 }
+summary { display:flex; align-items:center; justify-content:space-between; cursor:pointer; list-style:none; gap:28px; padding:16px 0; font-weight:600; letter-spacing:-.05em; line-height:1.25 }
 summary::-webkit-details-marker { display:none }
 summary span,summary span::after { display:block; flex:none; width:.8em; height:2px; background:currentColor }
 summary span::after { content:''; transform:rotate(90deg); transition:transform .2s var(--ease-out) }
@@ -201,11 +207,11 @@ details[open] summary span::after { transform:none }
 .return { margin-left:auto }
 .legal { padding-block:clamp(68px,8vw,132px); width:min(810px,100% - 2 * var(--edge)); margin-inline:auto; min-height:62svh; overflow-wrap:anywhere }
 .legal h1 { font-size:clamp(46px,6vw,87px) }
-.legal .date { font-size:16px; margin:22px 0 40px; font-weight:650 }
-.legal h2 { font-size:clamp(28px,2.5vw,39px); margin:48px 0 17px; letter-spacing:-.05em; line-height:1.12; font-weight:650 }
+.legal .date { font-size:16px; margin:22px 0 40px; font-weight:600 }
+.legal h2 { font-size:clamp(28px,2.5vw,39px); margin:48px 0 17px; letter-spacing:-.05em; line-height:1.12; font-weight:600 }
 .legal p,.legal li { font-size:clamp(17px,1.4vw,20px); line-height:1.64; letter-spacing:-.02em }
 .legal p+p,.legal li+li,.legal h1+p { margin-top:17px }
-.legal a { text-decoration:underline; text-underline-offset:3px; font-weight:650 }
+.legal a { text-decoration:underline; text-underline-offset:3px; font-weight:600 }
 .legal .pill { margin-top:38px; text-decoration:none }
 @media (min-aspect-ratio: 2/1) and (min-width:1051px) {
   .hero { min-height:clamp(660px,41vw,1080px) }
