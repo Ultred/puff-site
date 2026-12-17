@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#031525">
+  <title>Puff · A little fish. A big escape.</title>
+  <meta name="description" content="Help Puff escape a sushi tank in a two-thumb underwater runner by Plume &amp; Throttle. Watch the gameplay and try a boost. Coming soon to Android, with iOS to follow.">
+  <link rel="canonical" href="https://puff-site-chi.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Puff by Plume &amp; Throttle">
+  <meta property="og:title" content="Puff · A little fish. A big escape.">
+  <meta property="og:description" content="Help Puff escape a sushi tank in a two-thumb underwater runner by Plume &amp; Throttle. Watch the gameplay and try a boost. Coming soon to Android, with iOS to follow.">
+  <meta property="og:url" content="https://puff-site-chi.vercel.app/">
+  <meta property="og:image" content="https://puff-site-chi.vercel.app/art/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Puff swimming through a sunlit opening in the reef">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="/icons/puff-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/icons/puff-48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/icons/puff-180.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/manrope.woff2" crossorigin>
+  <link rel="preload" as="image" type="image/webp" href="/art/hero-puff.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/puff.css">
+  <script src="/puff.js" defer></script>
+</head>
+<body class="home" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3.5 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="play-triangle" viewBox="0 0 24 24"><path d="M6 3.5 20 12 6 20.5Z" stroke-linejoin="round" fill="currentColor"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="volume" viewBox="0 0 24 24"><path d="M3 9h4l5-4.5v15L7 15H3Z" stroke-linejoin="round"/></symbol>
+ </defs>
+</svg>
+<header class="mast" id="mast">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="Puff by Plume &amp; Throttle, home"><img width="44" height="44" src="/icons/puff-96.png" alt="">Plume &amp; Throttle</a>
+    <nav id="main-links" class="main-links" aria-label="Main">
+      <a href="#game">Gameplay</a><a href="#play">How to play</a><a href="#story">Story</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="tools" hidden>
+      <button class="sound icon-control" type="button" aria-label="Music and effects" aria-pressed="false" title="Turn sound on">
+        <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use href="#volume"/><path class="muted" d="m16.4 9.4 5.2 5.2m0-5.2-5.2 5.2"/><path class="audible" d="M15.6 8.5a5 5 0 0 1 0 7m2.9-10a9.1 9.1 0 0 1 0 13"/></svg>
+      </button>
+      <button type="button" id="menu-button" aria-expanded="false" aria-controls="main-links"><span>Menu</span><i aria-hidden="true"></i></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="title" data-surface="navy">
+    <div class="ocean" aria-hidden="true">
+      <div class="camera">
+        <picture class="cave">
+          <source media="(max-width: 620px)" srcset="/art/cave-small.webp">
+          <img src="/art/cave.webp" alt="" width="1672" height="941" fetchpriority="high">
+        </picture>
+        <div class="swimmer">
+          <div class="float">
+            <img class="tail" src="/art/trail.webp" width="216" height="130" alt="">
+            <img class="star" src="/art/hero-puff.webp" alt="" width="799" height="595" fetchpriority="high">
+          </div>
+        </div>
+        <div class="air" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+    <div class="wrap hero-inner">
+      <span class="wordmark" aria-hidden="true"><span><img src="/art/letter-p.webp" alt="" width="300" height="339" fetchpriority="high"></span><span><img src="/art/letter-u.webp" alt="" width="270" height="310" fetchpriority="high"></span><span><img src="/art/letter-f.webp" alt="" width="246" height="342" fetchpriority="high"></span><span><img src="/art/letter-f2.webp" alt="" width="260" height="321" fetchpriority="high"></span></span>
+      <div class="hero-baseline">
+        <div class="message">
+          <p class="release">An underwater runner for two thumbs.<br>Coming soon to Android, with iOS to follow.</p>
+          <h1 id="title"><span class="sr-only">Puff. </span>A little fish.<br>A big escape.</h1>
+        </div>
+        <div class="actions">
+          <a class="pill" href="/media/reef-run.mp4" data-watch>Watch gameplay <span class="coin"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use href="#play-triangle"/></svg></span></a>
+          <a class="text-link under" href="#game">Explore Puff <svg viewBox="0 0 24 24" class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <a class="dive" href="#game">Scroll to dive <span aria-hidden="true"></span></a>
+    </div>
+  </section>
+
+  <section id="game" class="chapter game" aria-labelledby="game-title" data-surface="light">
+    <div class="wrap chapter-grid">
+      <div class="game-copy">
+        <h2 id="game-title" data-enter>Out of <br>the tank.</h2>
+        <p data-enter>Puff just escaped Chef Tatsu’s sushi restaurant. In this underwater runner, you’ll dodge jellyfish, squeeze through crab traps and send sharks tumbling.</p>
+        <a class="pill ink" data-watch data-enter href="/media/reef-run.mp4">Watch the run <span class="coin"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use href="#play-triangle"/></svg></span></a>
+      </div>
+      <figure class="device-wrap" data-enter>
+        <a class="device" data-watch aria-label="Play Puff gameplay, 22 seconds" href="/media/reef-run.mp4">
+          <img src="/media/poster.webp" alt="Puff boosting toward a shark in FEVER mode" width="960" height="540" loading="lazy">
+          <span class="play-button"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use href="#play-triangle"/></svg></span>
+        </a>
+        <img src="/art/fever.webp" class="fever" width="460" height="352" alt="" loading="lazy">
+        <img class="pearl p1" src="/art/pearls.webp" width="180" height="182" alt="" loading="lazy">
+        <img class="pearl p2" src="/art/pearls.webp" width="180" height="182" alt="" loading="lazy">
+        <figcaption>In-game footage <span aria-hidden="true">·</span> Development build</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="play" class="chapter play" aria-labelledby="play-title" data-surface="navy">
+    <div class="water" aria-hidden="true">
+      <img src="/art/reef.webp" alt="" class="water-bg" width="1664" height="832" loading="lazy">
+      <img src="/art/corals.webp" alt="" class="corals" width="1560" height="347" loading="lazy">
+      <img src="/art/fan.webp" alt="" class="fan" width="472" height="438" loading="lazy">
+      <img src="/art/kelp.webp" alt="" class="kelp" width="328" height="611" loading="lazy">
+    </div>
+    <div class="wrap chapter-grid">
+      <div class="play-copy">
+        <h2 id="play-title" data-enter>Puff up. <br>Let go.</h2>
+        <p data-enter>Hold the left side of the screen to swim up. Lift your thumb to drift down.</p>
+        <p data-enter>Hold the right side to puff up and bounce sharks away. Let go to blast forward. The bigger you get, the faster you use up air.</p>
+      </div>
+      <div class="practice" data-enter>
+        <div class="lane" aria-hidden="true">
+          <img src="/art/pearls.webp" class="goal" alt="" width="180" height="182" loading="lazy">
+          <img src="/art/trail.webp" class="wake" alt="" width="216" height="130" loading="lazy">
+          <div class="puffer"><img id="demo-fish" src="/art/swim.webp" alt="" width="418" height="278" loading="lazy" draggable="false"></div>
+        </div>
+        <button type="button" id="pump" class="pill" aria-describedby="demo-help" hidden>
+          <span class="meter"></span><span class="pump-label">Hold to puff up</span>
+          <span class="coin"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></span>
+        </button>
+        <p class="hint" id="demo-help" hidden>Try it here. Release to boost.</p>
+        <span class="sr-only" id="demo-result" role="status"></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="chapter story" aria-labelledby="story-title" data-surface="light">
+    <div class="wrap">
+      <div class="story-heading">
+        <h2 id="story-title" data-enter>Before the splash.</h2>
+        <div class="story-tools" hidden>
+          <span class="counter" aria-hidden="true">1 / 5</span>
+          <button type="button" class="outline-control previous" aria-label="Previous story panel"><svg viewBox="0 0 24 24" class="icon reverse" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button type="button" class="outline-control next" aria-label="Next story panel"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+      <div class="panels" tabindex="0" role="region" aria-label="Puff’s origin story" aria-roledescription="carousel" data-enter>
+        <figure class="panel">
+          <img src="/art/story-tank.webp" width="1152" height="864" alt="Puff watches from the restaurant tank" loading="lazy">
+          <figcaption>For as long as Puff can remember, the whole ocean has been about three tail flicks wide.</figcaption>
+        </figure>
+        <figure class="panel">
+          <img src="/art/story-race.webp" width="1152" height="864" alt="Blitz the sailfish races across the television above Puff’s tank" loading="lazy">
+          <figcaption>Then Blitz, the fastest sailfish on TV, flashes past. Puff wants to know what that kind of speed feels like.</figcaption>
+        </figure>
+        <figure class="panel">
+          <img src="/art/story-chef.webp" width="1152" height="864" alt="Chef Tatsu turns to the tank" loading="lazy">
+          <figcaption>Chef Tatsu has other plans for tonight’s special. And he’s reaching for the net.</figcaption>
+        </figure>
+        <figure class="panel">
+          <img src="/art/story-net.webp" width="1152" height="864" alt="Puff inflates inside the net, stretching the ropes" loading="lazy">
+          <figcaption>Puff takes the biggest gulp of his life. The net stretches. The glass starts to crack.</figcaption>
+        </figure>
+        <figure class="panel">
+          <img src="/art/story-crab.webp" width="1152" height="864" alt="Grumpy Crab sits in the wreckage with a deadpan stare" loading="lazy">
+          <figcaption>One mighty splash later, Puff is on his way to the bay. Grumpy Crab is still getting water out of his ears.</figcaption>
+        </figure>
+      </div>
+      <span class="sr-only story-status" role="status"></span>
+    </div>
+  </section>
+
+  <section class="chapter questions" id="faq" aria-labelledby="faq-title" data-surface="light">
+    <div class="wrap chapter-grid">
+      <div class="questions-heading">
+        <h2 id="faq-title" data-enter>Questions?</h2>
+        <img class="crab" src="/art/crab.webp" alt="Grumpy Crab waiting at his counter" width="479" height="319" loading="lazy" data-enter>
+      </div>
+      <div class="answers">
+        <details data-enter open>
+          <summary>When can I play Puff?<span aria-hidden="true"></span></summary>
+          <p>Puff is in development at Plume &amp; Throttle. Android is coming first, with iOS to follow. We’ll post the release date and store links here when they’re ready.</p>
+        </details>
+        <details data-enter>
+          <summary>How do I get more air?<span aria-hidden="true"></span></summary>
+          <p>Swim through the blue bubbles or pick up an oxygen tank. Puff uses more air when he’s big, so stay small between obstacles.</p>
+        </details>
+        <details data-enter>
+          <summary>How do FEVER and Mega work?<span aria-hidden="true"></span></summary>
+          <p>Chain well-timed boosts to build Flow and enter FEVER. Extra oxygen fills the Mega meter. When it’s full, keep holding past full size to turn Puff into a speeding, obstacle-smashing ball.</p>
+        </details>
+        <details data-enter>
+          <summary>What are pearls for?<span aria-hidden="true"></span></summary>
+          <p>Take the pearls you collect to Grumpy Crab at the Crab Shack. He sells upgrades, accessories and items to bring on your next run.</p>
+        </details>
+        <details data-enter>
+          <summary>Can I play offline?<span aria-hidden="true"></span></summary>
+          <p>The game is designed for offline play. You’ll need an internet connection to download it and get updates.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="contact-lead">
+      <h2>Say hello.</h2>
+      <a class="email" href="mailto:plumeandthrottle@gmail.com?subject=Puff">plumeandthrottle@gmail.com<svg viewBox="0 0 24 24" class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+    <div class="foot-row">
+      <a class="brand" href="/" aria-label="Puff by Plume &amp; Throttle, home"><img width="44" height="44" src="/icons/puff-96.png" alt="">Plume &amp; Throttle</a>
+      <nav aria-label="Legal"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms &amp; Conditions</a></nav>
+      <a class="text-link up" href="#top">Back to top <svg viewBox="0 0 24 24" class="icon north" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+    <div class="imprint"><span>© 2026 Plume &amp; Throttle</span><button type="button" id="motion" hidden>Pause motion</button></div>
+  </div>
+</footer>
+<dialog id="cinema" aria-labelledby="movie-title">
+  <div class="movie-top">
+    <h2 id="movie-title">Puff gameplay</h2>
+    <form method="dialog"><button type="submit" class="icon-control" aria-label="Close video" autofocus><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+  </div>
+  <video preload="none" playsinline controls poster="/media/poster.webp" width="960" height="540" aria-label="Gameplay from the development build of Puff">
+    <source src="/media/reef-run.mp4" type="video/mp4">
+    <track src="/media/reef-run.vtt" label="English" srclang="en" kind="captions">
+    <a href="/media/reef-run.mp4">Watch the gameplay video</a>
+  </video>
+  <a class="movie-fallback" href="/media/reef-run.mp4" hidden>Open the video in a separate player</a>
+</dialog>
+</body>
+</html>
