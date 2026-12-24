@@ -6,7 +6,7 @@
 
 A little pufferfish escapes a sushi restaurant. Help him dodge traps, bounce off sharks and see how far he can swim.
 
-This is the public **website** for the upcoming mobile game by Plume & Throttle. It includes a captioned, 22-second gameplay preview recorded in a development build, a boost you can try in your browser and five paintings from Puff’s story.
+This is the public **website** for the upcoming mobile game by Plume & Throttle. It includes a captioned, 59-second trailer filmed in a development build, a boost you can try in your browser and five paintings from Puff’s story.
 
 ## Run locally
 
@@ -21,7 +21,7 @@ Open [localhost](http://127.0.0.1:8000/) in a browser. The site uses plain HTML,
 ## Check a change
 
 - Try a phone viewport and a wide screen. Use the menu and the keyboard to visit each section.
-- Select **Watch gameplay** and enable English captions. Press Escape to close the player. If you opted into music, it should resume.
+- Select **Watch the trailer** and enable English captions. Press Escape to close the player. If you opted into music, it should resume.
 - Under **How to play**, hold the button with a pointer, Space or Enter. Release it to boost. A quick tap demonstrates the whole move.
 - Swipe through the story or focus the gallery and use the arrow keys. Try the FAQ, legal links and the motion control in the footer.
 - With JavaScript off, the video links should open the MP4 directly and the story should scroll horizontally.
