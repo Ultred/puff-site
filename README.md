@@ -6,7 +6,7 @@
 
 A little pufferfish escapes a sushi restaurant. Help him dodge traps, bounce off sharks and see how far he can swim.
 
-This is the public **website** for the upcoming mobile game by Plume & Throttle. It includes a captioned, 59-second trailer filmed in a development build, a boost you can try in your browser and five paintings from Puff’s story.
+This is the public **website** for the upcoming mobile game by Plume & Throttle. It includes a captioned, 59-second trailer filmed in a development build, a boost you can try in your browser and five panels from Puff’s story.
 
 ## Run locally
 
